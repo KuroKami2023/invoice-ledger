@@ -10,7 +10,7 @@ export default function App() {
       <Route path="/app" element={<Tool />} />
       <Route path="/docs" element={<DocIndex />} />
       <Route path="/docs/technical" element={<DocPage kind="technical" />} />
-      <Route path="/docs/guide" element={<DocPage kind="user-guide" />} />
+      <Route path="/docs/user-guide" element={<DocPage kind="user-guide" />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   );
