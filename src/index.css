@@ -35,3 +35,11 @@ body { background: var(--color-bg); color: var(--color-inkc); font-family: var(-
 .docs-body blockquote{border-left:3px solid var(--color-brand);padding:4px 0 4px 14px;color:var(--color-muted);margin:0 0 14px}
 .docs-body strong{color:var(--color-ink)}
 .docs-body hr{border:0;border-top:1px solid var(--color-line);margin:22px 0}
+
+/* mobile refinements */
+@media (pointer:coarse){
+  button,select,textarea,input:not([type=checkbox]):not([type=radio]):not([type=file]){min-height:44px}
+}
+.docs-body table{display:block;overflow-x:auto}
+.back-fab{bottom:max(1rem, env(safe-area-inset-bottom))}
+@media(max-width:640px){.appside nav a{font-size:12.5px;padding:8px 10px}}
