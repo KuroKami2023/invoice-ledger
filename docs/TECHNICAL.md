@@ -49,7 +49,7 @@ Eight fictional invoices generated relative to “today” at seed time (`offset
 
 ## Browser APIs used
 
-`localStorage`, `Blob`/`URL.createObjectURL` (downloads), `FileReader` (import), Clipboard API, `mailto:` compose. No network requests; fonts load from the sibling `fonts/` directory when served from the repo root.
+`localStorage`, `Blob`/`URL.createObjectURL` (downloads), `FileReader` (import), Clipboard API, `mailto:` compose. No network requests; fonts load from the sibling `../fonts/` directory when served from the repo root.
 
 ## Accessibility & responsiveness
 
