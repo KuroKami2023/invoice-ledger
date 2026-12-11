@@ -45,7 +45,7 @@ export default function Landing() {
             <a className="hover:text-white" href="#how">How it works</a>
             <a className="hover:text-white" href="#problems">The problem</a>
           </div>
-          <Button className="ml-auto sm:ml-0" onClick={() => { window.location.hash = '#/app'; }}>Open the app</Button>
+          <Button className="ml-auto sm:ml-0" onClick={() => { window.location.hash = '#/app'; }}>Open the ledger</Button>
         </div>
       </nav>
 
