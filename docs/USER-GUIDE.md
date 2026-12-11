@@ -1,8 +1,8 @@
-# PayTrail — User Guide (non-technical)
+# Invoice Ledger & Payment Chaser — User Guide (non-technical)
 
 ## What this is
 
-PayTrail is a simple invoice book for a small business or freelance finance work. It keeps every invoice you've issued in one list, shows you who owes money and how late they are, and writes a polite payment reminder for you — you decide if and when it gets sent.
+This is a simple invoice book for a small business or freelance finance work. It keeps every invoice you've issued in one list, shows you who owes money and how late they are, and writes a polite payment reminder for you — you decide if and when it gets sent.
 
 **Who it's for:** anyone who issues invoices and currently tracks them in a spreadsheet, email threads, or memory.
 
@@ -12,11 +12,11 @@ Open [`../index.html`](../index.html). You'll see a sample ledger with 8 fiction
 
 ## The basics
 
-**Add an invoice** — fill in the client, invoice number, amount and due date, then click *Add to ledger*. PayTrail refuses likely duplicates (same invoice number, or same client + amount + date) and tells you why — that's the double-payment guard doing its job.
+**Add an invoice** — fill in the client, invoice number, amount and due date, then click *Add to ledger*. It refuses likely duplicates (same invoice number, or same client + amount + date) and tells you why — that's the double-payment guard doing its job.
 
 **Move it through its life** — every row has a status dropdown: *Draft → Awaiting approval → Approved → Sent → Paid*. The totals at the top (outstanding, overdue, awaiting approval, collected) update themselves, and unpaid amounts are automatically grouped by how overdue they are (current, 1–30 days, 31–60, 61+).
 
-**Chase payment politely** — in the reminder section, pick an unpaid invoice. PayTrail drafts the message ("Hi Santos Trading Co., a friendly reminder that invoice INV-… for ₱… is now X day(s) overdue…"). Copy it into email or chat yourself, or open it pre-filled in your email app. Nothing ever sends automatically.
+**Chase payment politely** — in the reminder section, pick an unpaid invoice. It drafts the message ("Hi Santos Trading Co., a friendly reminder that invoice INV-… for ₱… is now X day(s) overdue…"). Copy it into email or chat yourself, or open it pre-filled in your email app. Nothing ever sends automatically.
 
 ## Bring your own data
 
@@ -42,7 +42,7 @@ Dates use `YYYY-MM-DD`. Status is optional (`draft`, `awaiting-approval`, `appro
 ## FAQ
 
 **Why was my invoice rejected as a duplicate?**
-PayTrail found the same invoice number, or the same client + amount + issue date. Check the existing row before adding again — this guard exists to prevent double entry (and double payment).
+It found the same invoice number, or the same client + amount + issue date. Check the existing row before adding again — this guard exists to prevent double entry (and double payment).
 
 **Why doesn't my new invoice show in the Outstanding total?**
 Outstanding only counts *Approved* and *Sent* invoices. Drafts and awaiting-approval invoices are still in progress, so they don't count as money owed yet.

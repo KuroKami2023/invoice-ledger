@@ -1,4 +1,4 @@
-# PayTrail — Invoice Ledger & Payment Chaser
+# Invoice Ledger & Payment Chaser
 
 One register for every invoice — draft, approval, sent, paid — with duplicate blocking, due-date aging, and drafted payment reminders.
 

@@ -1,4 +1,4 @@
-# PayTrail — Technical Documentation
+# Invoice Ledger & Payment Chaser — Technical Documentation
 
 ## Purpose
 
@@ -10,7 +10,7 @@ A single-file, browser-local invoice register with an approval workflow, duplica
 - **State:** an in-memory `invoices[]` array is the single source of truth. Every mutation goes through `save()` → `render()`.
 - **Persistence:** `localStorage` key `invoiceLedger.v1` (JSON array). First load (or corrupted/empty storage) seeds the fictional sample ledger. Storage failures (private mode) are caught and the app continues in-memory.
 - **Rendering:** full-table re-render on every change (`render()` rebuilds tbody, KPIs, aging chips, and the reminder `<select>`). Demo scale (tens of rows) makes this imperceptible and keeps the code simple and consistent.
-- **Styling:** portfolio design tokens (CSS custom properties) with a per-product green accent, sidebar app shell (`PayTrail` brand) that collapses to a top bar under 900px.
+- **Styling:** portfolio design tokens (CSS custom properties) with a per-product green accent, sidebar app shell (Invoice Ledger brand) that collapses to a top bar under 900px.
 
 ## Data model
 
